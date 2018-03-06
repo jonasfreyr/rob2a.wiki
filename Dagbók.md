@@ -1,3 +1,6 @@
 <h2> 27.02.2018 </h2>- Við byrjuðum að koma með hugmyndir og ákvöðum að reyna að gera flóknari handlegg fyrir róbotinn. Enduðum á því að taka hann í sundur og gera grunninn og arminn.
-
+<br>
+<h2> 01.03.2018 </h2> - Við höldum áfram að gera arminn og grunninn. Reyna að láta þá rugga sem minnst.
+<br>
+<h2> 06.03.2018 </h2>
 
