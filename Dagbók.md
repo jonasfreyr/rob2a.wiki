@@ -3,4 +3,5 @@
 <h2> 01.03.2018 </h2> - Við höldum áfram að gera arminn og grunninn. Reyna að láta þá rugga sem minnst.
 <br>
 <h2> 06.03.2018 </h2> - Við settum klónna og grunninn saman og gerðum counter weight á klónna því núna er hún orðin svo þung.
-
+<br>
+<h2> 08.03.2018 </h2> - Við ákvöðum að breyta grunninum svo hann yrði stöðugari.
