@@ -5,3 +5,5 @@
 <h2> 06.03.2018 </h2> - Við settum klónna og grunninn saman og gerðum counter weight á klónna því núna er hún orðin svo þung.
 <br>
 <h2> 08.03.2018 </h2> - Við ákvöðum að breyta grunninum svo hann yrði stöðugari.
+<br>
+<h2> 13.03.2018 </h2> - Kláruðum að setja saman og byrjuðum að tengja.
