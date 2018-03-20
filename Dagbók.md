@@ -10,4 +10,4 @@
 <br>
 <h2> 15.03.2018 </h2> - Kláruðum að tengja.
 <br>
-<h2> 20.03.2018 </h2> - Fengum hugmyndir um þrautir.
+<h2> 20.03.2018 </h2> - Tókum róbatann í sundur og ætlum að setja hann á belti.
