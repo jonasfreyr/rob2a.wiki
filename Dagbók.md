@@ -7,3 +7,7 @@
 <h2> 08.03.2018 </h2> - Við ákvöðum að breyta grunninum svo hann yrði stöðugari.
 <br>
 <h2> 13.03.2018 </h2> - Kláruðum að setja saman og byrjuðum að tengja.
+<br>
+<h2> 15.03.2018 </h2> - Kláruðum að tengja.
+<br>
+<h2> 20.03.2018 </h2> - Fengum hugmyndir um þrautir.
