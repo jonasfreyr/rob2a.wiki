@@ -11,3 +11,5 @@
 <h2> 15.03.2018 </h2> - Kláruðum að tengja.
 <br>
 <h2> 20.03.2018 </h2> - Tókum róbatann í sundur og ætlum að setja hann á belti.
+<br>
+<h2> 05.04.2018 </h2> - Kláruðum að setja beltin og láta þau virka.
