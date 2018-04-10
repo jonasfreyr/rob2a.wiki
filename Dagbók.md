@@ -13,3 +13,5 @@
 <h2> 20.03.2018 </h2> - Tókum róbatann í sundur og ætlum að setja hann á belti.
 <br>
 <h2> 05.04.2018 </h2> - Kláruðum að setja beltin og láta þau virka.
+<br>
+<h2> 10.04.2018 </h2> - Settum arminn á róbotinn, settum skóflu að framan, tengdum allt og létum allt virka.
