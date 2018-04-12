@@ -14,4 +14,6 @@
 <br>
 <h2> 05.04.2018 </h2> - Kláruðum að setja beltin og láta þau virka.
 <br>
-<h2> 10.04.2018 </h2> - Settum arminn á róbotinn, settum skóflu að framan, tengdum allt og létum allt virka.
+<h2> 05.04.2018 </h2> - Settum arminn á róbotinn, settum skóflu að framan, tengdum allt og létum allt virka.
+<br>
+<h2> 12.04.2018 </h2> - Fórum með róbotinn út og tókum upp myndband af honum.
